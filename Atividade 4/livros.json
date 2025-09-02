@@ -1,0 +1,36 @@
+[
+    {
+        "id": 1,
+        "titulo": "Hobbit",
+        "autor": "J. R. R. Tolkien",
+        "ano": 1937
+    },
+
+    {
+        "id": 2,
+        "titulo": "Memórias Póstumas de Brás Cubas",
+        "autor": "Machado de Assis",
+        "ano": 1881
+    },
+
+    {
+        "id": 3,
+        "titulo": "Harry Potter e a Pedra Filosofal",
+        "autor": "J. K. Rowling",
+        "ano": 1997
+    },
+
+    {
+        "id": 4,
+        "titulo": "Harry Potter e a Câmara Secreta",
+        "autor": "J. K. Rowling",
+        "ano": "1998"
+    },
+
+    {
+        "id": 5,
+        "titulo": "Diário de um Banana",
+        "autor": "Jeff Kinney",
+        "ano": 2008
+    }
+]

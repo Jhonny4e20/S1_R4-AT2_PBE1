@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "nome": "Aniversário",
+        "data": "2025-09-24"
+    },
+    
+    {
+        "id": 2,
+        "nome": "Natal",
+        "data": "2025-12-25"
+    },
+
+    {
+        "id": 3,
+        "nome": "Hallowen",
+        "data": "2025-10-31"
+    },
+
+    {
+        "id": 4,
+        "nome": "Dias das Mulheres",
+        "data": "2026-03-08"
+    },
+
+    {
+        "id": 5,
+        "nome": "Páscoa",
+        "data": "2026--04-05"
+    }
+]

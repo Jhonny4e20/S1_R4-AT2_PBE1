@@ -1,0 +1,31 @@
+[
+    {
+        "id": 1,
+        "nome": "Erick Santos",
+        "email": "erick.santos@gmail.com"
+    },
+
+    {
+        "id": 2,
+        "nome": "Jordan Belfort",
+        "email": "jordan.belfort@gmail.com"
+    },
+
+    {
+        "id": 3,
+        "nome": "Gustavo Rossi",
+        "email": "gustavo.rossi@gmail.com"
+    },
+
+    {
+        "id": 4,
+        "nome": "Jason Susanto",
+        "email": "jason.susanto@gmail.com"
+    },
+
+    {
+        "id": 5,
+        "nome": "Bryan Luna",
+        "email": "bryan.luna@gmail.com"
+    }
+]
